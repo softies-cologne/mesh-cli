@@ -1,0 +1,9 @@
+{
+  "network": "local",
+  "data": {
+    "serverAddress": "http://localhost:8080"
+  },
+  "construction": {
+    "serverAddress": "http://localhost:8080"
+  }
+}
